@@ -3,7 +3,6 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · vishal-krishna-kumar</sub></p>
 <h1>Vishal Krishna Kumar</h1>
 <h2>Applied AI &amp; Software Engineer</h2>
 <p>M.S. CS (Data Science) @ CityU Seattle '27 · RAG / LLM evaluation / AI agents · Open to 2027 SWE &amp; ML roles</p>
@@ -52,7 +51,7 @@
 | [BraTS Attention U-Net](https://github.com/Vishal-Krishna-Kumar/BRaTS-attention-Tumor-Segmentation-UNet-) | 3D Attention U-Net for brain-tumor segmentation (BraTS 2019), trained and modified from the public code of Islam et al. (2019); team lead, **2nd place, Hack for Research 2025** | PyTorch, 3D medical imaging |
 | [DeepFake-Detection-System](https://github.com/Vishal-Krishna-Kumar/DeepFake-Detection-System) | A copy of PyDeepFakeDet (Fudan Vision and Learning Lab) kept for study. My own 2023 team project (XceptionNet, published at TDEMAS 2023) is described in [this write-up](https://www.vishal-krishna.me/#/blog/deepfake-detection-with-xception) | PyTorch (the copy); TensorFlow/Keras (my project) |
 | [AlphaZero-Chess](https://github.com/Vishal-Krishna-Kumar/AlphaZero-Chess) | My walkthrough of Robert Förster's AlphaZero tutorial: self-play with MCTS and a policy-value network. The implementation is his | PyTorch, MCTS |
-| [NLP sequence labeling](https://github.com/Vishal-Krishna-Kumar/nlp-sequence-labeling-autocorrection) · [Formality classification](https://github.com/Vishal-Krishna-Kumar/nlp_FormalityClassification) | HMM/Viterbi + RNN/LSTM tagging and spelling correction; BiLSTM/CNN/BERT/DeBERTa formality classifier (GYAFC) | PyTorch, Hugging Face |
+| [NLP sequence labeling](https://github.com/Vishal-Krishna-Kumar/nlp-sequence-labeling-autocorrection) · [Formality classification](https://github.com/Vishal-Krishna-Kumar/nlp_FormalityClassification) | HMM/Viterbi + RNN/LSTM tagging and spelling correction; BiLSTM/CNN/BERT/DeBERTa formality classifier on GYAFC (CNN F1 0.819) | PyTorch, Hugging Face |
 
 📄 **Publication:** S. Ezra Vethamani, Kawin P., Rishi R., Vishal K. *"Deepfake Detection System: AI and Deep Learning Framework for Cyber Verification."* TDEMAS, 2023.
 
